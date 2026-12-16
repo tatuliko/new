@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ქართული საახალწლო ზღაპარი — IV კლასი</title>
+<meta name="claude:search" content="IV კლასის ინტერაქტიული ქართული საახალწლო ზღაპარი. ზამთრის სოფელში ხუთ ტრადიციას აღმოაჩენთ, პასუხობთ ქვიზს და ხატავთ სათამაშოებს. New Year storybook quiz for children.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&family=Noto+Serif+Georgian:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit}
+body{margin:0;background:linear-gradient(#0F172A,#1E293B) fixed;color:#F8FAFC;font:20px/1.7 'Noto Sans Georgian',sans-serif}
+h1,h2{font-family:'Noto Serif Georgian',serif;margin:0;line-height:1.35}
+h1{font-size:clamp(22px,2.6vw,34px)}
+header,main{max-width:1500px;margin:auto;padding:12px 16px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+main{display:grid;grid-template-columns:3fr 2fr;gap:18px;align-items:start}
+@media(max-width:850px){main{grid-template-columns:1fr}}
+button{font:700 18px 'Noto Sans Georgian',sans-serif;border:2px solid #FBBF24;background:#1E293B;color:#F8FAFC;border-radius:14px;padding:8px 14px;cursor:pointer}
+button:hover,button:focus-visible{background:#334155;outline:3px solid #F59E0B}
+#stars{font-size:34px;color:#475569}#stars b{color:#FBBF24;text-shadow:0 0 12px #F59E0B}
+#scene{width:100%;display:block;border-radius:24px;box-shadow:0 0 40px #1d4ed855}
+.spot{cursor:pointer;animation:glow 2.4s ease-in-out infinite;outline:none}
+.spot:hover,.spot:focus{animation:none;filter:drop-shadow(0 0 14px #FBBF24)}
+@keyframes glow{50%{filter:drop-shadow(0 0 9px #FBBF24)}}
+.tag{font:700 14px 'Noto Sans Georgian';fill:#0F172A}
+.flake{animation:fall linear infinite}@keyframes fall{to{transform:translateY(460px)}}
+.tw{animation:tw 3s infinite}@keyframes tw{50%{opacity:.2}}
+.smoke{animation:smk 4s infinite;opacity:0}@keyframes smk{20%{opacity:.7}to{opacity:0;transform:translate(25px,-60px) scale(2)}}
+#santa{display:block;width:min(100%,260px);margin:auto}
+.wave{opacity:0}.talk .wave{animation:tw .7s infinite;opacity:1}
+.talk #mouth{animation:m .3s infinite alternate;transform-origin:100px 108px}@keyframes m{from{transform:scaleY(.3)}to{transform:scaleY(1.5)}}
+#card{background:radial-gradient(#FFFBEB,#FDE9B8);color:#1f2937;border-radius:20px;padding:18px 20px;border:4px double #B45309}
+#card span.s.on{background:#FBBF24;border-radius:6px}
+#card .opt{display:block;width:100%;margin-top:8px;background:#fff;color:#1f2937;text-align:left}
+#card .opt.ok{background:#86efac}#card .opt.no{background:#fca5a5}
+#note{font-size:15px;color:#FBBF24}
+#shop{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+#shop[hidden]{display:none}#shop h2{grid-column:1/-1}
+.toy svg{width:100%;height:160px}
+dialog{background:#FFFBEB;color:#1f2937;border:5px solid #DC2626;border-radius:24px;width:min(94vw,520px);font-size:22px}
+dialog::backdrop{background:#020617cc}dialog svg{width:100%;height:300px}
+.spark{position:fixed;color:#FBBF24;font-size:28px;pointer-events:none;animation:sp 1.2s ease-out forwards;z-index:9}
+@keyframes sp{to{transform:translate(var(--x),var(--y)) scale(.2);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.smoke{opacity:.5}}
+</style>
+</head>
+<body>
+<header>
+<h1>ქართული საახალწლო ზღაპარი — IV კლასი</h1>
+<div id="stars" aria-label="პროგრესი"></div>
+<div><button id="mute">🔈 ხმა ჩართულია</button> <button id="again">🔊 თავიდან მოსმენა</button> <button id="open">🎨 ხატვის სახელოსნო</button></div>
+</header>
+<main>
+<section>
+<svg id="scene" viewBox="0 0 600 430" aria-label="საახალწლო სოფელი">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#3730a3"/></linearGradient><radialGradient id="lamp"><stop stop-color="#FBBF24" stop-opacity=".7"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="430" fill="url(#sky)"/><g id="sky2"></g>
+<circle cx="330" cy="55" r="25" fill="#FEF3C7"/><circle cx="341" cy="48" r="22" fill="#1a1e48"/>
+<path d="M0 230L110 80L200 210L300 110L420 230L500 90L600 200V430H0Z" fill="#475a8c"/>
+<path d="M82 118L110 80L137 119L118 112L105 126ZM272 138L300 110L330 140L305 134ZM474 130L500 90L530 126L505 118Z" fill="#F8FAFC"/>
+<path d="M0 260Q150 200 320 260T600 240V430H0Z" fill="#CBD5E1"/>
+<g id="trees"></g>
+<path d="M0 340Q200 290 380 345T600 330V430H0Z" fill="#F8FAFC"/>
+
+<g class="spot" tabindex="0" role="button" data-i="4" aria-label="სვანური კოშკი">
+<path d="M478 232L485 105H520L527 232Z" fill="#78716c"/><path d="M478 108L502 76L527 108Z" fill="#F8FAFC"/><path d="M492 122h7v12h-7zM508 122h7v12h-7zM500 160h7v13h-7z" fill="#FBBF24"/>
+<rect x="452" y="236" width="104" height="22" rx="11" fill="#FBBF24"/><text class="tag" x="504" y="252" text-anchor="middle">სვანური კოშკი</text></g>
+
+<g class="spot" tabindex="0" role="button" data-i="0" aria-label="ოდა-სახლი">
+<circle class="smoke" cx="175" cy="170" r="8" fill="#CBD5E1"/><circle class="smoke" style="animation-delay:2s" cx="175" cy="170" r="8" fill="#CBD5E1"/>
+<path d="M167 205v-35h17v45" fill="#7f1d1d"/><path d="M40 235L120 170L205 235Z" fill="#DC2626"/><path d="M45 231L120 170L200 231L120 185Z" fill="#fff"/>
+<path d="M55 232h136v72H55z" fill="#92400e"/><path d="M70 244h28v28H70zM148 244h28v28h-28z" fill="#FBBF24" stroke="#451a03" stroke-width="3"/><path d="M110 304v-45q13-14 26 0v45z" fill="#451a03"/>
+<path d="M55 304h136M62 304v25M95 304v25M155 304v25M184 304v25" stroke="#78350f" stroke-width="6"/>
+<g fill="#94a3b8"><ellipse cx="122" cy="317" rx="4" ry="6"/><ellipse cx="135" cy="334" rx="5" ry="7"/><ellipse cx="124" cy="352" rx="6" ry="8"/></g>
+<rect x="22" y="342" width="84" height="22" rx="11" fill="#FBBF24"/><text class="tag" x="64" y="358" text-anchor="middle">მეკვლე</text></g>
+
+<g class="spot" tabindex="0" role="button" data-i="1" aria-label="ჩიჩილაკი">
+<circle cx="245" cy="300" r="48" fill="url(#lamp)"/><path d="M245 265v100" stroke="#a16207" stroke-width="6"/>
+<path d="M245 265q-42 20-30 65M245 265q-22 30-14 72M245 265q0 40 0 76M245 265q22 30 14 72M245 265q42 20 30 65" fill="none" stroke="#FEF3C7" stroke-width="7" stroke-linecap="round"/>
+<g fill="#DC2626"><circle cx="245" cy="262" r="8"/><circle cx="216" cy="329" r="5"/><circle cx="275" cy="329" r="5"/></g>
+<rect x="203" y="370" width="84" height="22" rx="11" fill="#FBBF24"/><text class="tag" x="245" y="386" text-anchor="middle">ჩიჩილაკი</text></g>
+
+<g class="spot" tabindex="0" role="button" data-i="2" aria-label="საახალწლო სუფრა">
+<path d="M302 245h115v12H302zM308 257v92M411 257v92" stroke="#78350f" stroke-width="7" fill="#78350f"/>
+<path d="M305 310h110v10H305z" fill="#DC2626"/><path d="M312 320h96l-8 25h-80z" fill="#F8FAFC"/>
+<g fill="#d97706"><ellipse cx="330" cy="302" rx="17" ry="8"/><path d="M355 309l12-18 13 18z"/></g><path d="M392 260v45M403 260v40" stroke="#7f1d1d" stroke-width="7" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="320" y="353" width="80" height="22" rx="11" fill="#FBBF24"/><text class="tag" x="360" y="369" text-anchor="middle">სუფრა</text></g>
+
+<g class="spot" tabindex="0" role="button" data-i="3" aria-label="მეალილოები">
+<circle cx="478" cy="335" r="46" fill="url(#lamp)"/>
+<g fill="#F8FAFC" stroke="#94a3b8"><path d="M430 385l15-60h18l15 60zM492 385l13-52h16l14 52z"/></g>
+<g fill="#fcd9b6"><circle cx="454" cy="313" r="13"/><circle cx="513" cy="321" r="12"/></g>
+<path d="M441 308q13-22 26 0M501 316q12-21 24 0" fill="#DC2626"/>
+<path d="M476 322h14v20h-14z" fill="#FBBF24" stroke="#451a03" stroke-width="3"/><path d="M528 358h25l-5 18h-15zM530 358q10-20 21 0" fill="#a16207" stroke="#78350f" stroke-width="3"/>
+<rect x="437" y="392" width="100" height="22" rx="11" fill="#FBBF24"/><text class="tag" x="487" y="408" text-anchor="middle">ალილო</text></g>
+<g id="snow" pointer-events="none"></g>
+</svg>
+</section>
+<aside>
+<svg id="santa" viewBox="0 0 200 230" aria-label="ქართველი თოვლის ბაბუა">
+<path d="M30 230Q38 130 100 125Q162 130 170 230Z" fill="#e2e8f0"/><path d="M70 140L100 230L130 140Z" fill="#F8FAFC" stroke="#94a3b8" stroke-width="2"/>
+<path d="M66 195h68v10H66z" fill="#78350f"/><path d="M122 160h22M122 166h22" stroke="#B45309" stroke-width="4" stroke-dasharray="3 3"/>
+<circle cx="100" cy="82" r="38" fill="#fcd9b6"/>
+<path d="M62 62Q64 22 100 20Q136 22 138 62Q100 48 62 62Z" fill="#cbd5e1"/><path d="M100 22v30M72 40q28 10 56 0" stroke="#475569" stroke-width="3" fill="none"/>
+<path d="M62 85Q50 160 100 188Q150 160 138 85Q120 115 100 98Q80 115 62 85Z" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<g fill="#1e293b"><circle cx="86" cy="76" r="4"/><circle cx="114" cy="76" r="4"/></g>
+<path d="M76 67q10-7 20 0M104 67q10-7 20 0" stroke="#fff" stroke-width="5" fill="none"/><circle cx="100" cy="88" r="7" fill="#f4a896"/>
+<ellipse id="mouth" cx="100" cy="108" rx="10" ry="4" fill="#7f1d1d"/>
+<path class="wave" d="M160 80q14 18 0 36M172 68q24 30 0 60M40 80q-14 18 0 36M28 68q-24 30 0 60" fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<div id="note"></div>
+<div id="card" aria-live="polite"><button id="start" style="width:100%;font-size:24px">✨ დავიწყოთ მოგზაურობა!</button></div>
+</aside>
+<section id="shop" hidden><h2>საახალწლო სათამაშოების სახელოსნო</h2></section>
+</main>
+<dialog id="dlg"></dialog>
+<script>
+const $=s=>document.querySelector(s);
+const T=[
+['მეკვლეობა და დალოცვა','ახალი წლის დილას ოჯახი განსაკუთრებულ სტუმარს, მეკვლეს, ელოდება. მეკვლე ის არის, ვინც წელს პირველი შემოდგამს ფეხს სახლში. მას ხელში ტკბილეული უჭირავს, რომ მთელი წელი ტკბილი იყოს. ზღურბლზე ის ამბობს: „შემოვდგი ფეხი, გწყალობდეთ ღმერთი!“ და ოჯახს ჯანმრთელობასა და ბარაქას უსურვებს.','ვინ არის მეკვლე?',['ახალ წელს სახლში პირველი შემსვლელი','სუფრის გამშლელი','ჩიჩილაკის გამყიდველი']],
+['ჩიჩილაკი','ჩიჩილაკი ქართული საახალწლო ხეა, რომელიც განსაკუთრებით გურიასა და სამეგრელოშია გავრცელებული. გურიაში ახალ წელს კალანდას ეძახიან. ოსტატი თხილის ტოტს ფრთხილად თლის, სანამ თეთრი, ხვეული ბურბუშელა არ გაჩნდება. ხალხი მას წმინდა ბასილის წვერს ეძახის. ჩიჩილაკს ხილითა და წითელი კენკრით რთავენ, რომ ოჯახში სიუხვე იყოს.','რომელი ხისგან თლიან ჩიჩილაკს ყველაზე ხშირად?',['თხილისგან','ნაძვისგან','მუხისგან']],
+['საახალწლო სუფრა','საახალწლო ღამეს ქართული სუფრა სიკეთითა და სურნელით ივსება. დიასახლისი აცხობს ბასილას, კაცის ან სხვა ფიგურის ფორმის კვერს. მაგიდაზე დევს თაფლში მოხარშული ნიგვზის გოზინაყი. გვერდით ჩურჩხელები და წითელი ვაშლები ბრწყინავს. ტკბილეული ტკბილ და ბარაქიან წელს ნიშნავს.','რისგან მზადდება ტრადიციული გოზინაყი?',['ნიგვზისა და თაფლისგან','ფქვილისა და რძისგან','ვაშლისა და ყველისგან']],
+['ალილო','შობის დღეებში სოფელსა და ქალაქში მხიარული სიმღერა ისმის. მეალილოები კარდაკარ დადიან და ქრისტეს შობას ულოცავენ ხალხს. ხელში ფარნები და კალათები უჭირავთ. მასპინძლები მათ კვერცხს, ტკბილეულსა და სხვა საჩუქრებს აძლევენ. შეგროვილ სიკეთეს გაჭირვებულებს უნაწილებენ.','რას უშვრებიან ალილოზე შეგროვილ საჩუქრებს?',['გაჭირვებულებს უნაწილებენ','თოვლში მალავენ','ბაზარზე ყიდიან']],
+['ლამპრობა სვანეთში','მაღალ მთებში, ძველი სვანური კოშკების ძირას, ზამთარი გრძელი და თოვლიანია. სვანეთში ზამთრის მიწურულს ლამპრობას აღნიშნავენ. მამაკაცები ანთებულ ლამპრებს მიაბრძანებენ და თოვლიანი ღამე ნათდება. ხალხი ოჯახის მშვიდობასა და სიმრავლეს ითხოვს.','რა უჭირავთ ხელში ლამპრობაზე?',['ანთებული ლამპრები','ჩიჩილაკები','ყურძნის კალათები']]];
+const done=new Set;let muted=0,last='',cur=0,timer,ac;
+function stars(){$('#stars').innerHTML=T.map((_,i)=>i<done.size?'<b>★</b>':'★').join('')}
+function stop(){cur++;clearTimeout(timer);window.speechSynthesis&&speechSynthesis.cancel();document.body.classList.remove('talk')}
+function say(text){
+ stop();last=text;const id=cur,p=text.match(/[^.!?]+[.!?]+[“”]?\s*/g)||[text],els=[...document.querySelectorAll('#card .s')];
+ const S=window.speechSynthesis,vs=S?S.getVoices():[],ka=vs.filter(x=>x.lang.toLowerCase().startsWith('ka')),man=ka.find(x=>/giorgi|გიორგი/i.test(x.name)),v=man||ka[0];
+ const can=S&&!muted&&(v||!vs.length);
+ $('#note').textContent=!muted&&!can?'ამ ბრაუზერში ქართული ხმა ვერ მოიძებნა. წაიკითხეთ ტექსტი ან სცადეთ Microsoft Edge.':'';
+ let n=0;document.body.classList.add('talk');
+ (function next(){
+  if(id!==cur)return;
+  els.forEach(e=>e.classList.remove('on'));
+  if(n>=p.length){document.body.classList.remove('talk');return}
+  const s=p[n++];els.find(e=>e.textContent.trim()===s.trim())?.classList.add('on');
+  if(!can){timer=setTimeout(next,s.length*65);return}
+  const u=new SpeechSynthesisUtterance(s);u.lang='ka-GE';u.pitch=man?.85:.6;u.rate=.92;if(v)u.voice=v;
+  u.onend=next;u.onerror=()=>{if(id===cur){$('#note').textContent='გახმოვანება ვერ ჩაირთო. წაიკითხეთ ტექსტი ან სცადეთ Microsoft Edge.';document.body.classList.remove('talk')}};
+  window._u=u;S.speak(u);
+ })();
+}
+const spans=t=>(t.match(/[^.!?]+[.!?]+[“”]?\s*/g)||[t]).map(s=>`<span class="s">${s}</span>`).join('');
+function bell(){
+ try{ac=ac||new AudioContext();ac.resume();[1047,1319,1568,2093].forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.12;o.frequency.value=f;g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.9);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1)})}catch(e){}
+}
+function sparks(el){const r=el.getBoundingClientRect();for(let i=0;i<30;i++){const s=document.createElement('i');s.className='spark';s.textContent='✦';s.style.cssText=`left:${r.x+r.width/2}px;top:${r.y}px;--x:${Math.random()*360-180}px;--y:${Math.random()*300-200}px`;document.body.append(s);setTimeout(()=>s.remove(),1300)}}
+function show(i){
+ const [h,story,q,a]=T[i];
+ $('#card').innerHTML=`<h2>${h}</h2><p>${spans(story)}</p><p><b>${q}</b></p><div id="opts"></div><p id="fb"></p>`;
+ a.map((t,k)=>[t,k]).sort(()=>Math.random()-.5).forEach(([t,k])=>{
+  const b=document.createElement('button');b.className='opt';b.textContent=t;
+  b.onclick=()=>{
+   if(done.has(i)&&$('#card .ok'))return;
+   if(k){b.classList.add('no');const m='არაუშავს, კიდევ ერთხელ დავფიქრდეთ!';$('#fb').innerHTML=spans(m);say(m);return}
+   b.classList.add('ok');done.add(i);stars();if(!muted)bell();sparks(b);
+   const m='ყოჩაღ, სწორია! შენ ახალი ვარსკვლავი აანთე.';$('#fb').innerHTML=spans(m);say(m);
+   if(done.size===5){const f=document.createElement('button');f.textContent='🎨 სახელოსნოში გადასვლა';f.onclick=shop;$('#card').append(f)}
+  };
+  $('#opts').append(b);
+ });
+ say(story+' '+q);
+}
+function shop(){
+ $('#shop').hidden=false;
+ const m='ყოჩაღ, IV კლასო! ახლა კი დროა, ჩვენი ნანახი ტრადიციები ფურცელზე გავაცოცხლოთ და საახალწლო სათამაშოები დავხატოთ!';
+ $('#card').innerHTML=`<p>${spans(m)}</p>`;say(m);$('#shop').scrollIntoView({behavior:'smooth'});
+}
+const R='#DC2626',G='#F59E0B',D='#78350f';
+const c=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const p=(d,f,s='none',w=3)=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round"/>`;
+const toys=[
+['მორთული ჩიჩილაკი',p('M50 15V92','none',D,4)+p('M50 18Q12 30 22 68M50 18Q30 40 35 74M50 18V76M50 18Q70 40 65 74M50 18Q88 30 78 68','none','#d6b56c',4)+c(50,16,6,R)+c(22,69,4,R)+c(78,69,4,R)+p('M35 92h30','none',D,5),['შუაში გაავლე გრძელი სწორი ღერო.','წვეროდან ორივე მხარეს დახატე ხვეული „წვერი“.','დაუმატე წითელი კენკრა და სადგამი.']],
+['ჩურჩხელა და წითელი ვაშლი',p('M28 8v18','none',D,2)+p('M28 26V82','none','#7f1d1d',13)+p('M24 38h8M24 52h8M24 66h8','none','#b45309')+p('M66 45C38 28 36 85 58 85q8-4 16 0C96 85 94 28 66 45Z',R)+p('M66 45q0-12 8-16','none',D)+p('M70 34q14-10 18 2q-10 8-18-2','#16a34a'),['დახატე ძაფი და მასზე გრძელი, ტალღოვანი ჩურჩხელა.','გვერდით გააკეთე მრგვალი ვაშლი ყუნწითა და ფოთლით.','გააფერადე და ვაშლს თეთრი ბზინვა დაუტოვე.']],
+['მზე-ბორჯღალი',c(50,50,44,'#FEF3C7')+[0,1,2,3,4,5,6].map(i=>`<g transform="rotate(${i*360/7} 50 50)">${p('M50 50Q72 38 62 12','none',G,6)}</g>`).join('')+c(50,50,8,R),['დახატე დიდი წრე და შუაში პატარა წრე.','შუიდან გამოიყვანე შვიდი მოხრილი სხივი ერთი მიმართულებით.','გააფერადე ოქროსფრად.']],
+['მეკვლის ჯადოსნური კალათა',p('M25 55Q50 0 75 55','none',D,5)+c(34,50,11,R)+p('M46 56l10-22 12 22z',G)+c(68,50,10,'#fbbf24')+p('M15 55h70L74 90H26Z','#b45309',D)+p('M20 66h60M23 78h54M35 56l4 33M65 56l-4 33','none',D,2),['დახატე კალათის ძირი და მრგვალი სახელური.','ჩააწყვე ვაშლი, გოზინაყი და ტკბილეული.','კალათას წნული ხაზებით დაუმატე ნახატი.']],
+['ალილოს ოქროს ზანზალაკი',p('M50 22C28 24 34 62 18 76H82C66 62 72 24 50 22Z',G,D)+c(50,83,7,D)+p('M50 20L30 8v24ZM50 20L70 8v24Z',R)+c(50,20,6,'#991b1b'),['დახატე ზარის ფორმა, ქვემოთ ფართო.','ქვეშ პატარა ბურთულა, ზემოთ წითელი ბაფთა მიუმატე.','გააფერადე და ბზინვის ხაზი დაუტოვე.']],
+['ქართველი თოვლის ბაბუა',p('M15 96Q22 55 50 55T85 96Z','#e2e8f0','#64748b')+c(50,40,20,'#fcd9b6')+p('M30 30Q50-4 70 30Z','#94a3b8')+p('M31 43Q30 80 50 86Q70 80 69 43Q50 62 31 43Z','#fff','#94a3b8')+c(42,37,2,'#000')+c(58,37,2,'#000')+c(50,45,4,'#f4a896'),['დახატე მრგვალი სახე და მრგვალი სვანური ქუდი.','დაუმატე გრძელი თეთრი წვერი, თვალები და ცხვირი.','ჩააცვი თეთრი ნაბადი.']]];
+toys.forEach(([n,a,steps])=>{
+ const art=`<svg viewBox="0 0 100 100" role="img" aria-label="${n}">${a}</svg>`,b=document.createElement('button');
+ b.className='toy';b.style.cssText='background:#FFFBEB;color:#1f2937';b.innerHTML=art+n;
+ b.onclick=()=>{const d=$('#dlg');d.innerHTML=`<h2>${n}</h2>${art}<ol>${steps.map(s=>`<li>${s}</li>`).join('')}</ol><form method="dialog"><button>დახურვა</button></form>`;d.showModal()};
+ $('#shop').append(b);
+});
+const rnd=n=>Math.random()*n;
+$('#sky2').innerHTML=Array.from({length:45},()=>`<circle class="tw" style="animation-delay:-${rnd(3)}s" cx="${rnd(600)}" cy="${rnd(150)}" r="${rnd(1.4)+.5}" fill="#fff"/>`).join('');
+$('#snow').innerHTML=Array.from({length:70},()=>`<circle class="flake" style="animation-duration:${7+rnd(9)}s;animation-delay:-${rnd(16)}s" cx="${rnd(600)}" cy="-10" r="${1+rnd(2.5)}" fill="#fff" opacity=".85"/>`).join('');
+$('#trees').innerHTML=[[18,270,1],[222,235,.8],[282,240,1.1],[432,265,.9],[572,270,1.2]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-55L18-20H8L27 10H12L32 42H-32L-12 10H-27L-8-20H-18Z" fill="#14532d"/><path d="M0-55L11-34H-11Z" fill="#fff"/></g>`).join('');
+document.querySelectorAll('.spot').forEach(e=>{e.onclick=()=>show(+e.dataset.i);e.onkeydown=k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();e.onclick()}}});
+$('#start').onclick=()=>{const m='გამარჯობა, ჩემო ძვირფასო მეოთხეკლასელებო! კეთილი იყოს თქვენი მობრძანება ჩემს ზღაპრულ სოფელში. დააჭირეთ მანათობელ ადგილებს და ერთად აღმოვაჩინოთ საახალწლო ტრადიციები.';$('#card').innerHTML=`<p>${spans(m)}</p>`;say(m)};
+$('#again').onclick=()=>last&&say(last);
+$('#mute').onclick=e=>{muted=!muted;e.target.textContent=muted?'🔇 ხმა გამორთულია':'🔈 ხმა ჩართულია';if(muted)stop()};
+$('#open').onclick=shop;
+window.speechSynthesis&&speechSynthesis.getVoices();
+stars();
+</script>
+</body>
+</html>
